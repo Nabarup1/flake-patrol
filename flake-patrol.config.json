@@ -1,0 +1,49 @@
+{
+  "target": {
+    "path": "../flake-patrol-shop",
+    "github": "Nabarup1/flake-patrol-shop",
+    "baseBranch": "main",
+    "framework": "vitest"
+  },
+  "shift": {
+    "endAt": "07:30",
+    "minHours": 6.5,
+    "scoutRuns": 30,
+    "isolatedRuns": 20,
+    "heartbeatSeconds": 60
+  },
+  "verify": {
+    "confidence": 0.99,
+    "maxRuns": 1500,
+    "fullSuiteShuffles": 5
+  },
+  "fix": {
+    "maxAttempts": 3,
+    "tirionBin": "tirion",
+    "tirionTimeoutSeconds": 900
+  },
+  "merge": {
+    "policy": "auto-when-green",
+    "autoMergeCategories": [
+      "async-wait",
+      "order-dependency",
+      "randomness",
+      "unordered-collection",
+      "resource-port"
+    ]
+  },
+  "models": {
+    "profiler": "groq:openai/gpt-oss-20b",
+    "reporter": "groq:openai/gpt-oss-120b",
+    "fallback": "cloudflare-workers-ai:@cf/openai/gpt-oss-120b"
+  },
+  "budget": {
+    "maxLlmCallsPerShift": 30,
+    "maxTokensPerShift": 60000
+  },
+  "sonar": {
+    "host": "https://sonarcloud.io",
+    "organization": "nabarup1",
+    "projectKey": "Nabarup1_flake-patrol-shop"
+  }
+}
