@@ -1,0 +1,530 @@
+{
+  "numTotalTestSuites": 20,
+  "numPassedTestSuites": 18,
+  "numFailedTestSuites": 2,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 37,
+  "numPassedTests": 36,
+  "numFailedTests": 1,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1797755200526,
+  "success": false,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["cart"],
+          "fullName": "cart adds new items and accumulates quantities",
+          "status": "passed",
+          "title": "adds new items and accumulates quantities",
+          "duration": 7.928699999999992,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["cart"],
+          "fullName": "cart updates quantity and removes item when set to zero",
+          "status": "passed",
+          "title": "updates quantity and removes item when set to zero",
+          "duration": 1.3888000000000602,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["cart"],
+          "fullName": "cart calculates subtotal and item count",
+          "status": "passed",
+          "title": "calculates subtotal and item count",
+          "duration": 1.21449999999993,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["cart"],
+          "fullName": "cart clears all items from the cart",
+          "status": "passed",
+          "title": "clears all items from the cart",
+          "duration": 1.0684999999999718,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["cart"],
+          "fullName": "cart saves the cart shortly after an item is added",
+          "status": "passed",
+          "title": "saves the cart shortly after an item is added",
+          "duration": 63.20320000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1797755201224,
+      "endTime": 1797755201299.389,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Own/flake-patrol-shop/test/cart/cart.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["coupons"],
+          "fullName": "coupons formats generated codes with valid alphabet characters",
+          "status": "passed",
+          "title": "formats generated codes with valid alphabet characters",
+          "duration": 7.9225999999999885,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["coupons"],
+          "fullName": "coupons normalizes whitespace and casing",
+          "status": "passed",
+          "title": "normalizes whitespace and casing",
+          "duration": 0.995900000000006,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["coupons"],
+          "fullName": "coupons rejects codes with invalid characters",
+          "status": "passed",
+          "title": "rejects codes with invalid characters",
+          "duration": 1.037300000000016,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["coupons"],
+          "fullName": "coupons generates unique codes for a campaign",
+          "status": "passed",
+          "title": "generates unique codes for a campaign",
+          "duration": 0.9850999999999885,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1797755201119,
+      "endTime": 1797755201129.9958,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Own/flake-patrol-shop/test/coupons/coupons.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["health server"],
+          "fullName": "health server responds with 200 ok on health endpoint",
+          "status": "passed",
+          "title": "responds with 200 ok on health endpoint",
+          "duration": 13.134800000000041,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["health server"],
+          "fullName": "health server returns 404 for unknown endpoints",
+          "status": "passed",
+          "title": "returns 404 for unknown endpoints",
+          "duration": 61.73159999999996,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1797755201235,
+      "endTime": 1797755201311.1348,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Own/flake-patrol-shop/test/http/health.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["metrics server"],
+          "fullName": "metrics server reports uptime and request count on metrics endpoint",
+          "status": "passed",
+          "title": "reports uptime and request count on metrics endpoint",
+          "duration": 32.92349999999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1797755201653,
+      "endTime": 1797755201685.9236,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Own/flake-patrol-shop/test/http/metrics.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["notifications"],
+          "fullName": "notifications returns immediately on successful execution",
+          "status": "passed",
+          "title": "returns immediately on successful execution",
+          "duration": 4.8513999999999555,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["notifications"],
+          "fullName": "notifications retries until success when intermediate calls fail",
+          "status": "passed",
+          "title": "retries until success when intermediate calls fail",
+          "duration": 22.981700000000046,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["notifications"],
+          "fullName": "notifications exhausts all attempts and rethrows final error",
+          "status": "passed",
+          "title": "exhausts all attempts and rethrows final error",
+          "duration": 18.684300000000064,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["notifications"],
+          "fullName": "notifications gives up quickly after three failures",
+          "status": "passed",
+          "title": "gives up quickly after three failures",
+          "duration": 59.4529,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1797755201071,
+      "endTime": 1797755201176.9817,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Own/flake-patrol-shop/test/notifications/notifications.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["inventory"],
+          "fullName": "inventory rejects invalid reservation quantities",
+          "status": "passed",
+          "title": "rejects invalid reservation quantities",
+          "duration": 6.397399999999948,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["inventory"],
+          "fullName": "inventory restocks inventory units",
+          "status": "passed",
+          "title": "restocks inventory units",
+          "duration": 0.61099999999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["inventory"],
+          "fullName": "inventory throws when reserving more than available stock",
+          "status": "passed",
+          "title": "throws when reserving more than available stock",
+          "duration": 2.2515999999999394,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["inventory"],
+          "fullName": "inventory new SKUs start with the default stock of 10",
+          "status": "failed",
+          "title": "new SKUs start with the default stock of 10",
+          "duration": 17.73810000000003,
+          "failureMessages": [
+            "AssertionError: expected 6 to be 10 // Object.is equality\n    at C:/Own/flake-patrol-shop/test/inventory/inventory.test.ts:21:38\n    at file:///C:/Own/flake-patrol-shop/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35\n    at file:///C:/Own/flake-patrol-shop/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26\n    at file:///C:/Own/flake-patrol-shop/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20\n    at new Promise (<anonymous>)\n    at runWithCancel (file:///C:/Own/flake-patrol-shop/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3397:10)\n    at file:///C:/Own/flake-patrol-shop/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3381:20\n    at new Promise (<anonymous>)\n    at runWithTimeout (file:///C:/Own/flake-patrol-shop/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3339:10)\n    at file:///C:/Own/flake-patrol-shop/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3989:64"
+          ],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["inventory"],
+          "fullName": "inventory reserving reduces stock",
+          "status": "passed",
+          "title": "reserving reduces stock",
+          "duration": 1.3233999999999924,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1797755201213,
+      "endTime": 1797755201241.611,
+      "status": "failed",
+      "message": "",
+      "name": "C:/Own/flake-patrol-shop/test/inventory/inventory.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["limits"],
+          "fullName": "limits allows requests within the configured quota",
+          "status": "passed",
+          "title": "allows requests within the configured quota",
+          "duration": 153.1388,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["limits"],
+          "fullName": "limits blocks requests exceeding the quota limit",
+          "status": "passed",
+          "title": "blocks requests exceeding the quota limit",
+          "duration": 105.17279999999994,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["limits"],
+          "fullName": "limits resets quota in subsequent time windows",
+          "status": "passed",
+          "title": "resets quota in subsequent time windows",
+          "duration": 202.47350000000006,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["limits"],
+          "fullName": "limits allows only one request when the limit is 1",
+          "status": "passed",
+          "title": "allows only one request when the limit is 1",
+          "duration": 32.87469999999996,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1797755201566,
+      "endTime": 1797755202060.1729,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Own/flake-patrol-shop/test/limits/limits.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["orders"],
+          "fullName": "orders formats order sequence numbers with standard padding",
+          "status": "passed",
+          "title": "formats order sequence numbers with standard padding",
+          "duration": 3.2971999999999753,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["orders"],
+          "fullName": "orders allows valid state transitions",
+          "status": "passed",
+          "title": "allows valid state transitions",
+          "duration": 0.6186000000000149,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["orders"],
+          "fullName": "orders rejects illegal status changes",
+          "status": "passed",
+          "title": "rejects illegal status changes",
+          "duration": 0.5930000000000177,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["orders"],
+          "fullName": "orders today's key matches today's UTC date",
+          "status": "passed",
+          "title": "today's key matches today's UTC date",
+          "duration": 1.539699999999982,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1797755201553,
+      "endTime": 1797755201559.6187,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Own/flake-patrol-shop/test/orders/orders.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["pricing"],
+          "fullName": "pricing rounds halves toward the nearest even integer",
+          "status": "passed",
+          "title": "rounds halves toward the nearest even integer",
+          "duration": 6.6877000000000635,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["pricing"],
+          "fullName": "pricing formats cent values as standard USD strings",
+          "status": "passed",
+          "title": "formats cent values as standard USD strings",
+          "duration": 0.8518000000000256,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["pricing"],
+          "fullName": "pricing applies percentage discounts accurately",
+          "status": "passed",
+          "title": "applies percentage discounts accurately",
+          "duration": 1.4288999999999987,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["pricing"],
+          "fullName": "pricing calculates regional sales tax",
+          "status": "passed",
+          "title": "calculates regional sales tax",
+          "duration": 0.7165999999999713,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["pricing"],
+          "fullName": "pricing computes complete order totals with tax and discount",
+          "status": "passed",
+          "title": "computes complete order totals with tax and discount",
+          "duration": 1.4353000000000975,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1797755201292,
+      "endTime": 1797755201303.8518,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Own/flake-patrol-shop/test/pricing/pricing.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["search"],
+          "fullName": "search returns empty list for blank queries",
+          "status": "passed",
+          "title": "returns empty list for blank queries",
+          "duration": 7.026900000000069,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["search"],
+          "fullName": "search filters out non-matching products",
+          "status": "passed",
+          "title": "filters out non-matching products",
+          "duration": 17.748499999999922,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["search"],
+          "fullName": "search finds matching products across shards",
+          "status": "passed",
+          "title": "finds matching products across shards",
+          "duration": 14.467199999999934,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1797755201227,
+      "endTime": 1797755201265.7485,
+      "status": "passed",
+      "message": "",
+      "name": "C:/Own/flake-patrol-shop/test/search/search.test.ts"
+    }
+  ]
+}
